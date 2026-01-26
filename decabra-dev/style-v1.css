@@ -1,0 +1,106 @@
+.trust-icons-clone {
+  background: #fff;
+  overflow: hidden;
+  border-bottom: 1px solid #00000040
+}
+.trust-icons-clone__track {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: -ms-grid;
+  display: grid;
+  grid-template-columns: repeat(3,1fr)
+}
+.trust-icons-clone__item {
+  text-align: center;
+  padding: 24px 16px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  position: relative
+}
+.trust-icons-clone__item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  background: #00000040
+}
+.trust-icons-clone__icon svg {
+  display: block;
+  margin: 0 auto 12px;
+  width: 24px;
+  height: 24px
+}
+.trust-icons-clone__item .title {
+  margin: 0 0 4px;
+  color: #000;
+  font-family: "Helvetica Now Text";
+  font-size: 16px;
+  font-weight: 800
+}
+.trust-icons-clone__item .desc {
+  color: #000;
+  font-family: "Helvetica Now Text";
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 19.6px;
+  margin: 0
+}
+.trust-icons-clone__underline {
+  text-decoration: underline;
+  text-underline-offset: 2px
+}
+.trust-icons-clone__cues {
+  display: none
+}
+.trust-icons-clone__cue {
+  display: inline-block;
+  width: 8px;
+  height: 1px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.3);
+  -webkit-transition: all .2s ease;
+  -o-transition: all .2s ease;
+  transition: all .2s ease
+}
+.trust-icons-clone__cue--active {
+  width: 16px;
+  height: 2px;
+  background: #000
+}
+@media (max-width:768px) {
+  .trust-icons-clone__track {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    overflow-x: auto;
+    -ms-scroll-snap-type: x mandatory;
+        scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch
+  }
+  .trust-icons-clone__item {
+    min-width: 100%;
+    scroll-snap-align: center
+  }
+  .trust-icons-clone__item::after {
+    display: none
+  }
+  .trust-icons-clone__track::-webkit-scrollbar {
+    display: none
+  }
+  .trust-icons-clone__cues {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 6px;
+    margin: 8px 0 16px
+  }
+}
